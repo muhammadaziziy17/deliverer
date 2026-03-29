@@ -37,7 +37,7 @@ Loyihani o'z kompyuteringizda ishga tushirish uchun quyidagi qadamlarni bajaring
 
 1. **Repozitoriyni yuklab oling:**
    `ash
-   git clone https://github.com/SizningUsername/deliverer.git
+   git clone https://github.com/muhammadaziziy17/deliverer.git
    cd deliverer
    `
 
