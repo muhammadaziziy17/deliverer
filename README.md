@@ -87,8 +87,8 @@ Loyihani o'z kompyuteringizda ishga tushirish uchun quyidagi qadamlarni bajaring
 outes/web.php — Tizim sahifalari va AJAX post so'rovlari uchun marshrutlar yig'indisi.
 - database/migrations/ — Baza tuzilmasi (Markets, Products, Deliveries jadvallari).
 
-## 🤝 Hissa qo'shish (Contributing)
-Pull requestlar qabul qilinadi. Katta o'zgarishlar uchun oldin nima o'zgartirmoqchi ekanligingiz haqida muhokama oching.
-
-## 📄 Litsenziya
-Bu loyiha ochiq manbali kodga ega (Open-source) va [MIT Litsenziyasi](https://opensource.org/licenses/MIT) asosida tarqatiladi.
+---
+## 📞 Aloqa
+Agar loyiha bo'yicha savollaringiz yoki takliflaringiz bo'lsa, quyidagi manzillar orqali bog'lanishingiz mumkin:
+* **Telegram:** [@ismlvmz]
+* **Email:** ismlvmz@yandex.com
